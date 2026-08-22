@@ -24,6 +24,8 @@ import json
 from dataclasses import dataclass, field
 from pathlib import Path
 
+import utils.transport
+import utils.session
 random.seed(42)
 
 OUT_DIR = Path(__file__).resolve().parent
